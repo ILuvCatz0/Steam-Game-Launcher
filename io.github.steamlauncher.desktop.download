@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=Steam Launcher
+Comment=Browse and launch your Steam games
+Exec=python3 -m steamlauncher
+Icon=applications-games
+Terminal=false
+Type=Application
+Categories=Game;
+Keywords=steam;games;launcher;
+StartupWMClass=steam-launcher
